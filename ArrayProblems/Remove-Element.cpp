@@ -2,7 +2,7 @@
 #include <vector>
 using namespace std;
 
-//  in-place algorithm is an algorithm that operates directly on the input data structure without requiring extra space proportional to the input size. 
+//  in-place algorithm is an algorithm that operates directly on the input data structure without requiring extra space proportional to the input size. z
 
 int removeElement(vector<int> &nums, int val){
     int k = 0;
